@@ -10,10 +10,10 @@
 
 ### About
 
-I'm a software engineer who builds clean, responsive, and maintainable web interfaces. I currently work as a Frontend Developer at **Redis Digital**, and I'm expanding into **AI engineering**.
+I'm a software engineer who builds clean, responsive, and maintainable web interfaces. I currently work as a Frontend Developer at **Redis Digital**, and I'm currently learning **AI engineering**.
 
 - **Focus:** Frontend development with React, Vue, and Astro
-- **Learning:** AI engineering and LLM-powered applications
+- **Learning:** AI engineering, including LLMs, AI agents, and building AI-powered applications
 - **Open to:** Collaboration and new opportunities
 
 ### Tech Stack
@@ -44,10 +44,3 @@ I'm a software engineer who builds clean, responsive, and maintainable web inter
 - **E-commerce Platform**: storefront frontend built with Astro, Node.js, and Tailwind CSS
 - **Manna Bakery & Rethrift**: business websites built with a teammate
 - **Performance Optimization**: page-speed improvements for KJ Adventures and Taglung Thakali
-
-### GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bijaydg&show_icons=true&hide_border=true" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijaydg&layout=compact&hide_border=true" height="150" alt="Top languages" />
-</p>
