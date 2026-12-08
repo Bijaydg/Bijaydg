@@ -10,7 +10,7 @@
 
 ### About
 
-I'm a software engineer who builds clean, responsive, and maintainable web interfaces. I currently work as a Frontend Developer at **Redis Digital**, and I'm currently learning **AI engineering**.
+I'm a software engineer who builds clean, responsive, and maintainable web interfaces, and I'm currently learning **AI engineering**.
 
 - **Focus:** Frontend development with React, Vue, and Astro
 - **Learning:** AI engineering, including LLMs, AI agents, and building AI-powered applications
@@ -42,5 +42,5 @@ I'm a software engineer who builds clean, responsive, and maintainable web inter
 ### Selected Work
 
 - **E-commerce Platform**: storefront frontend built with Astro, Node.js, and Tailwind CSS
-- **Manna Bakery & Rethrift**: business websites built with a teammate
-- **Performance Optimization**: page-speed improvements for KJ Adventures and Taglung Thakali
+- **Business Websites**: responsive websites for local businesses, built with a teammate
+- **Performance Optimization**: page-speed improvements for client websites
