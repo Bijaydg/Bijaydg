@@ -18,10 +18,26 @@ I'm a software engineer who builds clean, responsive, and maintainable web inter
 
 ### Tech Stack
 
-**Languages:** JavaScript, Python, HTML, CSS  
-**Frontend:** React, Redux, Vue.js, Astro, Tailwind CSS, Bootstrap, Sass  
-**Backend:** Node.js, Django, PostgreSQL, MongoDB, Firebase  
-**Tools:** Git, Docker, AWS, Jenkins, Cypress, Postman, Figma
+**Languages**  
+<img src="https://skillicons.dev/icons?i=js,py,html,css" />
+
+**Frameworks & Libraries**  
+<img src="https://skillicons.dev/icons?i=react,redux,vue,astro,nodejs,django" />
+
+**Styling**  
+<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass" />
+
+**Databases & Backend Services**  
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase" />
+
+**Testing**  
+<img src="https://skillicons.dev/icons?i=cypress,postman" />
+
+**DevOps & Cloud**  
+<img src="https://skillicons.dev/icons?i=git,docker,jenkins,aws" />
+
+**Design**  
+<img src="https://skillicons.dev/icons?i=figma" />
 
 ### Selected Work
 
