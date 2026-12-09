@@ -10,7 +10,7 @@
 
 ### About
 
-I'm a software engineer who builds clean, responsive, and maintainable web interfaces, and I'm currently learning **AI engineering**.
+I'm a web engineer who builds clean, responsive, and maintainable web interfaces, and I'm currently learning **AI engineering**.
 
 - **Focus:** Frontend development with React, Vue, and Astro
 - **Learning:** AI engineering, including LLMs, AI agents, and building AI-powered applications
